@@ -30,10 +30,8 @@ namespace MoveisMedeiros.Api.Controllers
 
             var inspecao = new Inspecao
             {
-                InspecaoKey = inspecaoDTO.InspecaoKey,
-                Status = inspecaoDTO.Status,
-                Observacoes = inspecaoDTO.Observacoes,
-                FurnitureId = inspecaoDTO.FurnitureId
+                ItemObraId = inspecaoDTO.ObraId,
+                Observacoes = inspecaoDTO.Observacoes
             };
 
             _context.Inspecoes.Add(inspecao);
@@ -51,10 +49,8 @@ namespace MoveisMedeiros.Api.Controllers
                 .Select(i => new InspecaoDto
                 {
                     Id = i.Id,
-                    InspecaoKey = i.InspecaoKey,
-                    Status = i.Status,
-                    Observacoes = i.Observacoes,
-                    FurnitureId = i.FurnitureId
+                    
+                    Observacoes = i.Observacoes
                 })
                 .ToListAsync();
 
@@ -76,12 +72,7 @@ namespace MoveisMedeiros.Api.Controllers
             if (obra == null)
                 return BadRequest("Obra não encontrada.");
 
-            inspecao.InspecaoKey = inspecaoDTO.InspecaoKey;
-            inspecao.Status = inspecaoDTO.Status;
             inspecao.Observacoes = inspecaoDTO.Observacoes;
-            //inspecao.ObraId = inspecaoDTO.ObraId;
-            inspecao.FurnitureId = inspecaoDTO.FurnitureId;
-
             await _context.SaveChangesAsync();
 
             return Ok("Inspeção atualizada com sucesso!");

@@ -3,88 +3,59 @@
   "WorkspaceRootPath": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127181526_Hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261127181526_Hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\historico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\historico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\obra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\obra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\itemobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\itemobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127165259_AddNullColunas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261127165259_AddNullColunas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\inspecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\inspecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\checklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\checklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\criarobradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\criarobradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\itemobradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\itemobradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\inspecaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\inspecaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\criarinspecaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\criarinspecaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\criarclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\criarclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\dtos\\inspecaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:dtos\\inspecaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\itemobracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\itemobracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\migrations\\20261125202014_altercolunas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:migrations\\20261125202014_altercolunas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\models\\itemobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:models\\itemobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202200836_CorrecaoInspeao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261202200836_CorrecaoInspeao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\controller\\checklistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:controller\\checklistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|c:\\users\\49768272830\\source\\repos\\moveismedeiros-lobas1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59403649-9B8F-9EFD-32EE-67990F911A89}|MoveisMedeiros.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\49768272830\\AppData\\Roaming\\Microsoft\\UserSecrets\\bf7b4c95-ce3e-4253-adef-189135173045\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202181757_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261202181757_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -94,278 +65,193 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 10,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriarInspecaoDto.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarInspecaoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CriarInspecaoDto.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarInspecaoDto.cs",
+              "RelativeToolTip": "DTOs\\CriarInspecaoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:13:42.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20261202200836_CorrecaoInspeao.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202200836_CorrecaoInspeao.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261202200836_CorrecaoInspeao.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202200836_CorrecaoInspeao.cs",
+              "RelativeToolTip": "Migrations\\20261202200836_CorrecaoInspeao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:08:36.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InspecaoController.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\InspecaoController.cs",
+              "RelativeDocumentMoniker": "Controller\\InspecaoController.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\InspecaoController.cs",
+              "RelativeToolTip": "Controller\\InspecaoController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADgvyAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:07:28.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InspecaoDto.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\InspecaoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\InspecaoDto.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\InspecaoDto.cs",
+              "RelativeToolTip": "DTOs\\InspecaoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:55:44.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChecklistController.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ChecklistController.cs",
+              "RelativeDocumentMoniker": "Controller\\ChecklistController.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ChecklistController.cs",
+              "RelativeToolTip": "Controller\\ChecklistController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:49:55.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ObraController.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ObraController.cs",
+              "RelativeDocumentMoniker": "Controller\\ObraController.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ObraController.cs",
+              "RelativeToolTip": "Controller\\ObraController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgvzcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:37:16.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemObra.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\ItemObra.cs",
+              "RelativeDocumentMoniker": "Models\\ItemObra.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\ItemObra.cs",
+              "RelativeToolTip": "Models\\ItemObra.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:36:41.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemObraDto.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\ItemObraDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ItemObraDto.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\ItemObraDto.cs",
+              "RelativeToolTip": "DTOs\\ItemObraDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:36:03.077Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\appsettings.json*",
-              "RelativeToolTip": "appsettings.json*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAB2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-27T18:22:42.388Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "20261127181526_Hash.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127181526_Hash.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261127181526_Hash.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127181526_Hash.cs",
-              "RelativeToolTip": "Migrations\\20261127181526_Hash.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T18:15:27.004Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Title": "ItemObraController.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ItemObraController.cs",
+              "RelativeDocumentMoniker": "Controller\\ItemObraController.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ItemObraController.cs",
+              "RelativeToolTip": "Controller\\ItemObraController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwFQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T17:34:48.605Z",
+              "WhenOpened": "2026-12-02T19:36:12.58Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginController.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\LoginController.cs",
-              "RelativeDocumentMoniker": "Controller\\LoginController.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\LoginController.cs",
-              "RelativeToolTip": "Controller\\LoginController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAASwD0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T17:33:53.324Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UsuarioController.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\UsuarioController.cs",
-              "RelativeDocumentMoniker": "Controller\\UsuarioController.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\UsuarioController.cs",
-              "RelativeToolTip": "Controller\\UsuarioController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAADwvxQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T17:29:33.646Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Historico.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Historico.cs",
-              "RelativeDocumentMoniker": "Models\\Historico.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Historico.cs",
-              "RelativeToolTip": "Models\\Historico.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:57:32.761Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Documento.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Documento.cs",
-              "RelativeDocumentMoniker": "Models\\Documento.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Documento.cs",
-              "RelativeToolTip": "Models\\Documento.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:56:23.463Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Usuario.cs",
-              "RelativeToolTip": "Models\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:55:48.373Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "20261127165259_AddNullColunas.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127165259_AddNullColunas.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261127165259_AddNullColunas.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261127165259_AddNullColunas.cs",
-              "RelativeToolTip": "Migrations\\20261127165259_AddNullColunas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:52:59.467Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "20261125202014_AlterCOlunas.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261125202014_AlterCOlunas.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261125202014_AlterCOlunas.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261125202014_AlterCOlunas.cs",
-              "RelativeToolTip": "Migrations\\20261125202014_AlterCOlunas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:20:14.488Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CriarObraDto.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarObraDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\CriarObraDto.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarObraDto.cs",
-              "RelativeToolTip": "DTOs\\CriarObraDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:11:23.455Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ItemObra.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\ItemObra.cs",
-              "RelativeDocumentMoniker": "Models\\ItemObra.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\ItemObra.cs",
-              "RelativeToolTip": "Models\\ItemObra.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:01:19.435Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 0,
               "Title": "Inspecao.cs",
               "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Inspecao.cs",
               "RelativeDocumentMoniker": "Models\\Inspecao.cs",
               "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Inspecao.cs",
               "RelativeToolTip": "Models\\Inspecao.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:02:04.588Z",
+              "WhenOpened": "2026-12-02T19:29:30.435Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "InspecaoController.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\InspecaoController.cs",
-              "RelativeDocumentMoniker": "Controller\\InspecaoController.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\InspecaoController.cs",
-              "RelativeToolTip": "Controller\\InspecaoController.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAApwFEAAAAOAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADoAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:02:39.057Z"
+              "WhenOpened": "2026-12-02T18:31:41.668Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Checklist.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Checklist.cs",
-              "RelativeDocumentMoniker": "Models\\Checklist.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Checklist.cs",
-              "RelativeToolTip": "Models\\Checklist.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:55:07.395Z",
+              "DocumentIndex": 12,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\49768272830\\AppData\\Roaming\\Microsoft\\UserSecrets\\bf7b4c95-ce3e-4253-adef-189135173045\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\bf7b4c95-ce3e-4253-adef-189135173045\\secrets.json",
+              "ToolTip": "C:\\Users\\49768272830\\AppData\\Roaming\\Microsoft\\UserSecrets\\bf7b4c95-ce3e-4253-adef-189135173045\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\bf7b4c95-ce3e-4253-adef-189135173045\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T18:19:10.705Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "ObraController.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ObraController.cs",
-              "RelativeDocumentMoniker": "Controller\\ObraController.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ObraController.cs",
-              "RelativeToolTip": "Controller\\ObraController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAApwDUAAAAkAAAAAAAAAA==",
+              "Title": "20261202181757_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202181757_Initial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261202181757_Initial.cs",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Migrations\\20261202181757_Initial.cs",
+              "RelativeToolTip": "Migrations\\20261202181757_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:50:13.289Z",
+              "WhenOpened": "2026-12-02T18:17:57.987Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Obra.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Obra.cs",
-              "RelativeDocumentMoniker": "Models\\Obra.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Obra.cs",
-              "RelativeToolTip": "Models\\Obra.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:49:51.754Z",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T18:15:28.772Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ClienteDto.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\ClienteDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ClienteDto.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\ClienteDto.cs",
-              "RelativeToolTip": "DTOs\\ClienteDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:25:36.808Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "CriarClienteDTO.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarClienteDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CriarClienteDTO.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\DTOs\\CriarClienteDTO.cs",
-              "RelativeToolTip": "DTOs\\CriarClienteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:25:02.116Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Cliente.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Cliente.cs",
-              "RelativeDocumentMoniker": "Models\\Cliente.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Models\\Cliente.cs",
-              "RelativeToolTip": "Models\\Cliente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:21:44.842Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ClienteController.cs",
-              "DocumentMoniker": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ClienteController.cs",
-              "RelativeDocumentMoniker": "Controller\\ClienteController.cs",
-              "ToolTip": "C:\\Users\\49768272830\\source\\repos\\MoveisMedeiros-Lobas1\\Controller\\ClienteController.cs",
-              "RelativeToolTip": "Controller\\ClienteController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAADwvxcAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T19:22:55.859Z"
             }
           ]
         }

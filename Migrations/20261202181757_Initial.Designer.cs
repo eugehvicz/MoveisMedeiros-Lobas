@@ -12,8 +12,8 @@ using MoveisMedeiros.Api.Data;
 namespace MoveisMedeiros.Api.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261127181526_Hash")]
-    partial class Hash
+    [Migration("20261202181757_Initial")]
+    partial class Initial
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -279,7 +279,6 @@ namespace MoveisMedeiros.Api.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Senha")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("SenhaHash")

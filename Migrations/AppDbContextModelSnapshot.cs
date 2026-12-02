@@ -156,19 +156,10 @@ namespace MoveisMedeiros.Api.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("FurnitureId")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("InspecaoKey")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<int>("ItemObraId")
                         .HasColumnType("int");
 
                     b.Property<string>("Observacoes")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Status")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
@@ -276,7 +267,6 @@ namespace MoveisMedeiros.Api.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Senha")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("SenhaHash")

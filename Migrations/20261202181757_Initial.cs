@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace MoveisMedeiros.Api.Migrations
 {
     /// <inheritdoc />
-    public partial class AtualizarChecklist : Migration
+    public partial class Initial : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -38,7 +38,8 @@ namespace MoveisMedeiros.Api.Migrations
                     Email = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     SenhaHash = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Perfil = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Ativo = table.Column<bool>(type: "bit", nullable: false)
+                    Ativo = table.Column<bool>(type: "bit", nullable: false),
+                    Senha = table.Column<string>(type: "nvarchar(max)", nullable: true)
                 },
                 constraints: table =>
                 {
@@ -119,29 +120,6 @@ namespace MoveisMedeiros.Api.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "Inspecoes",
-                columns: table => new
-                {
-                    Id = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    InspecaoKey = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Status = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Observacoes = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    ObraId = table.Column<int>(type: "int", nullable: false),
-                    FurnitureId = table.Column<string>(type: "nvarchar(max)", nullable: false)
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Inspecoes", x => x.Id);
-                    table.ForeignKey(
-                        name: "FK_Inspecoes_Obras_ObraId",
-                        column: x => x.ObraId,
-                        principalTable: "Obras",
-                        principalColumn: "Id",
-                        onDelete: ReferentialAction.Cascade);
-                });
-
-            migrationBuilder.CreateTable(
                 name: "ItensObra",
                 columns: table => new
                 {
@@ -191,16 +169,39 @@ namespace MoveisMedeiros.Api.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                name: "Inspecoes",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    InspecaoKey = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    Status = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    Observacoes = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    ItemObraId = table.Column<int>(type: "int", nullable: false),
+                    FurnitureId = table.Column<string>(type: "nvarchar(max)", nullable: true)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Inspecoes", x => x.Id);
+                    table.ForeignKey(
+                        name: "FK_Inspecoes_ItensObra_ItemObraId",
+                        column: x => x.ItemObraId,
+                        principalTable: "ItensObra",
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Cascade);
+                });
+
+            migrationBuilder.CreateTable(
                 name: "Checklist",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
-                    Chave = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    Chave = table.Column<string>(type: "nvarchar(max)", nullable: true),
                     Descricao = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Resultado = table.Column<int>(type: "int", nullable: false),
-                    DescricaoProblema = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    UrlImagem = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    DescricaoProblema = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    UrlImagem = table.Column<string>(type: "nvarchar(max)", nullable: true),
                     InspecaoId = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
@@ -235,9 +236,9 @@ namespace MoveisMedeiros.Api.Migrations
                 column: "UsuarioId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Inspecoes_ObraId",
+                name: "IX_Inspecoes_ItemObraId",
                 table: "Inspecoes",
-                column: "ObraId");
+                column: "ItemObraId");
 
             migrationBuilder.CreateIndex(
                 name: "IX_ItensObra_ObraId",
@@ -268,9 +269,6 @@ namespace MoveisMedeiros.Api.Migrations
                 name: "Historicos");
 
             migrationBuilder.DropTable(
-                name: "ItensObra");
-
-            migrationBuilder.DropTable(
                 name: "ObraUsuario");
 
             migrationBuilder.DropTable(
@@ -278,6 +276,9 @@ namespace MoveisMedeiros.Api.Migrations
 
             migrationBuilder.DropTable(
                 name: "Usuarios");
+
+            migrationBuilder.DropTable(
+                name: "ItensObra");
 
             migrationBuilder.DropTable(
                 name: "Obras");

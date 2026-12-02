@@ -12,8 +12,8 @@ using MoveisMedeiros.Api.Data;
 namespace MoveisMedeiros.Api.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261113174404_AtualizarChecklist")]
-    partial class AtualizarChecklist
+    [Migration("20261202200836_CorrecaoInspeao")]
+    partial class CorrecaoInspeao
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -34,7 +34,6 @@ namespace MoveisMedeiros.Api.Migrations
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("Chave")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Descricao")
@@ -42,7 +41,6 @@ namespace MoveisMedeiros.Api.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("DescricaoProblema")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("InspecaoId")
@@ -52,7 +50,6 @@ namespace MoveisMedeiros.Api.Migrations
                         .HasColumnType("int");
 
                     b.Property<string>("UrlImagem")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
@@ -162,28 +159,15 @@ namespace MoveisMedeiros.Api.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("FurnitureId")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("InspecaoKey")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("ObraId")
+                    b.Property<int>("ItemObraId")
                         .HasColumnType("int");
 
                     b.Property<string>("Observacoes")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Status")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("ObraId");
+                    b.HasIndex("ItemObraId");
 
                     b.ToTable("Inspecoes");
                 });
@@ -285,6 +269,9 @@ namespace MoveisMedeiros.Api.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Senha")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("SenhaHash")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -354,13 +341,13 @@ namespace MoveisMedeiros.Api.Migrations
 
             modelBuilder.Entity("MoveisMedeiros.Api.Models.Inspecao", b =>
                 {
-                    b.HasOne("MoveisMedeiros.Api.Models.Obra", "Obra")
+                    b.HasOne("MoveisMedeiros.Api.Models.ItemObra", "ItemObra")
                         .WithMany("Inspecoes")
-                        .HasForeignKey("ObraId")
+                        .HasForeignKey("ItemObraId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Obra");
+                    b.Navigation("ItemObra");
                 });
 
             modelBuilder.Entity("MoveisMedeiros.Api.Models.ItemObra", b =>
@@ -410,13 +397,16 @@ namespace MoveisMedeiros.Api.Migrations
                     b.Navigation("Checklist");
                 });
 
+            modelBuilder.Entity("MoveisMedeiros.Api.Models.ItemObra", b =>
+                {
+                    b.Navigation("Inspecoes");
+                });
+
             modelBuilder.Entity("MoveisMedeiros.Api.Models.Obra", b =>
                 {
                     b.Navigation("Documentos");
 
                     b.Navigation("Historicos");
-
-                    b.Navigation("Inspecoes");
 
                     b.Navigation("Itens");
                 });

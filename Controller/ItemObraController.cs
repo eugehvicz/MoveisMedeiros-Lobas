@@ -67,6 +67,40 @@ namespace MoveisMedeiros.Api.Controllers
             return Ok(itens);
         }
 
+        [HttpGet("{obraId}")]
+        public async Task<ActionResult<IEnumerable<ItemObraDto>>>
+           GetItensObraPorObra(int obraId)
+        {
+            var itens = await _context.ItensObra
+                .Where(i => i.ObraId == obraId)
+                .Select(i => new ItemObraDto
+                {
+                    Id = i.Id,
+                    NomeMovel = i.NomeMovel,
+                    Tipo = i.Tipo,
+                    Ambiente = i.Ambiente,
+                    Material = i.Material,
+                    Altura = i.Altura,
+                    Largura = i.Largura,
+                    ObraId = i.ObraId,
+                    Inspecoes = i.Inspecoes.Select(inspecao => new InspecaoDto
+                    {
+                        Id = inspecao.Id,
+                        Observacoes = inspecao.Observacoes,
+                        ObraId = inspecao.ItemObraId,
+                        Checklist = inspecao.Checklist.Select(checklist => new ChecklistDto
+                        {
+                            Id = checklist.Id,
+                            Descricao = checklist.Descricao,
+                            Resultado = checklist.Resultado
+                        }).ToList()
+                    }).ToList()
+                })
+                .ToListAsync();
+
+            return Ok(itens);
+        }
+
         [HttpPut]
         public async Task<IActionResult> UpdateItemObra(
             int id, CriarItemObraDto itemDTO)

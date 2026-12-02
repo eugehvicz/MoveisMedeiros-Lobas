@@ -65,7 +65,7 @@ namespace MoveisMedeiros.Api.Controllers
             return Ok(checklists);
         }
 
-        [HttpPut]
+        [HttpPut("{id}")]
         public async Task<IActionResult> UpdateChecklist(
             int id, CriarChecklistDto checklistDTO)
         {

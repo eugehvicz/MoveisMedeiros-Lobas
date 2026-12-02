@@ -53,10 +53,7 @@ namespace MoveisMedeiros.Api.Controllers
                     {
                         new Inspecao
                         {
-                            InspecaoKey = "",
-                            Status = "teste",
                             Observacoes = "teste",
-                            FurnitureId = "testeeee",
                             Checklist = new List<Checklist>
                             {
                                 new Checklist

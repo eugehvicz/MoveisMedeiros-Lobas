@@ -28,6 +28,6 @@ namespace MoveisMedeiros.Api.Models
         [JsonIgnore]
 
         public List<Historico> Historicos { get; set; } = new List<Historico>();
-        public string Senha { get; internal set; }
+        public string? Senha { get; internal set; }
     }
 }
