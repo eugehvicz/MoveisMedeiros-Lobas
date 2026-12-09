@@ -10,5 +10,7 @@
         public decimal Altura { get; set; }
         public decimal Largura { get; set; }
         public int ObraId { get; set; }
+
+        public List<InspecaoDto> Inspecoes { get; set; }
     }
 }
